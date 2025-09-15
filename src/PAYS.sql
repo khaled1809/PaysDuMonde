@@ -1,0 +1,14 @@
+DROP TABLE IF EXISTS `PAYS`;
+CREATE TABLE PAYS (
+  idP INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
+  nom VARCHAR(50) NOT NULL,
+  surface INT NOT NULL ,
+  n_habitants INT NOT NULL
+);
+
+INSERT INTO `PAYS` (`idP`, `nom`, `surface` , `n_habitants`) VALUES
+
+(1, 'Algerie', 2381741, 44900000),
+(2, 'France', 551695, 67013000),
+(3, 'Tunisie', 163610, 12360000),
+(4, 'Maroc', 710850, 37460000);
